@@ -23,4 +23,4 @@
 * Building out **ABS** web & resource tooling (`ardBus`) and personal/profile projects (`kirsten-bachert-profile`, `kd-life`)
 * Always learning, refining systems, and shipping practical tools
 
-📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/kirstenbachert) · [Ardmore Business Solutions](https://ardmorebusinesssolutions.com)
+📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/kirstenbachert)
