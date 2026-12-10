@@ -1,43 +1,26 @@
-# Hello World,
-### My name is ✨Kirsten.✨ I like to learn, build, explore, and solve. I like a challenge and I hate stagnation. That being said, I'm always diving into a new project or a new language. Check out my list of skills below as well as what I'm learning about and tinkering with atm. 
+# Hi, I'm Kirsten 👋
 
+**Director of Business Strategy & Operations** based in **Denver, CO** — bridging operational strategy, release/defect management, practical AI tooling, and full-stack software foundations.
 
+* 🧭 Leading strategy, operational resets, and process improvement at **Ardmore Business Solutions**
+* 📡 Experienced in high-stakes release & defect management, operational workflows, and internal AI initiatives (including contract work with **Charter Communications**)
+* 🛠️ Former Software Engineer, Engineering Team Lead & Project Manager at **Midwestern Interactive** (C#, .NET, React, TypeScript, AWS)
+* 🎓 Pursuing a **B.S. in Computer Science (Data Analytics)** at **Southern New Hampshire University** (B.S. in Business Administration – Organizational Leadership; Certified ScrumMaster)
 
-## Skills
-### 🖤🔥 My Favorites to Work With:
+---
 
-[![My Skills](https://skillicons.dev/icons?i=netlify,nextjs,react,ts,vercel,vscode&theme=dark)](https://skillicons.dev)  
+### What I Focus On
+* **Business Strategy & Operations:** Turnarounds, process improvement, SOPs/governance, and aligning technical execution with business outcomes
+* **AI & Workflow Automation:** Agentic AI workflows, internal tooling, and spec-driven development to cut manual overhead
+* **Delivery & Quality:** Release readiness, defect triage, data hygiene, and cross-functional team alignment
 
+### Tech & Tools
+`TypeScript` · `React` · `Next.js` · `C#` · `.NET` · `Python` · `SQL` · `AWS` · `Git` · `Jira`
 
-### 🖤💪 Other Skills In My Wheelhouse:
+---
 
-[![My Skills](https://skillicons.dev/icons?i=aws,css,dynamodb,figma,git,html,js,jquery,materialui,mongodb,mysql,php,sass,wordpress&theme=dark)](https://skillicons.dev)
+### Around GitHub
+* Building out **Ardmore Business Solutions** web & resource tooling (`ardBus`) and personal/profile projects (`kirsten-bachert-profile`, `kd-life`)
+* Always learning, refining systems, and shipping practical tools
 
-
-### 🖤📚 What I'm Playing Around With/Diving Deeper Into:
-
-[![My Skills](https://skillicons.dev/icons?i=jest,nodejs,laravel,tailwind&theme=dark)](https://skillicons.dev)
-
-
-
-
- ### GitHub Stats ⚡
-  
-  ###
-  [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=anuraghazra&layout=compact)](https://github.com/kirstendarling/github-readme-stats)
-
-
-<!--
-**KirstenDarling/KirstenDarling** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/kirstenbachert) · [Ardmore Business Solutions](https://ardmorebusinesssolutions.com)
