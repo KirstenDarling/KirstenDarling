@@ -2,7 +2,7 @@
 
 **Director of Business Strategy & Operations** based in **Denver, CO** — bridging operational strategy, release/defect management, practical AI tooling, and full-stack software foundations.
 
-* 🧭 Leading strategy, operational resets, and process improvement at **Ardmore Business Solutions**
+* 🧭 Leading strategy, operational resets, and process improvement at **ABS**
 * 📡 Experienced in high-stakes release & defect management, operational workflows, and internal AI initiatives (including contract work with **Charter Communications**)
 * 🛠️ Former Software Engineer, Engineering Team Lead & Project Manager at **Midwestern Interactive** (C#, .NET, React, TypeScript, AWS)
 * 🎓 Pursuing a **B.S. in Computer Science (Data Analytics)** at **Southern New Hampshire University** (B.S. in Business Administration – Organizational Leadership; Certified ScrumMaster)
